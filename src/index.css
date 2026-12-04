@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", "Noto Sans Telugu", system-ui, -apple-system, sans-serif;
+  --color-cream: #FAF8F4;
+  --color-cream-dark: #F2EEE5;
+  --color-forest: #1B4332;
+  --color-forest-light: #2D6A4F;
+  --color-navy: #0F172A;
+  --color-accent: #D97706;
+  --color-accent-warm: #EA580C;
+}
+
+:root {
+  --bg-cream: #FAF8F4;
+  --text-navy: #0F172A;
+  --primary-forest: #1B4332;
+  --accent-orange: #D97706;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", "Noto Sans Telugu", system-ui, -apple-system, sans-serif;
+  background-color: #FAF8F4;
+  color: #0F172A;
+  line-height: 1.65;
+}
+
+/* Accessibility text size modes for elderly and first-time users */
+html.text-scale-large {
+  font-size: 18px;
+}
+
+html.text-scale-xlarge {
+  font-size: 20px;
+}
+
+html.high-contrast body {
+  background-color: #FFFFFF;
+  color: #000000;
+}
+
+/* Clean accessible focus rings */
+*:focus-visible {
+  outline: 3px solid #D97706;
+  outline-offset: 2px;
+}
